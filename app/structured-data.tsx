@@ -28,10 +28,16 @@ const structuredData = {
       url: siteConfig.url,
       jobTitle: siteConfig.jobTitle,
       description: siteConfig.longDescription,
+      image: siteConfig.image,
       email: siteConfig.email,
       telephone: siteConfig.phone,
       sameAs: siteConfig.sameAs,
       knowsAbout: siteConfig.knowsAbout,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Nairobi",
+        addressCountry: "Kenya",
+      },
       contactPoint: [
         {
           "@type": "ContactPoint",

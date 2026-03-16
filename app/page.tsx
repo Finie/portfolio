@@ -1067,12 +1067,12 @@ export default function Home() {
             </div>
 
             <div className="space-y-6">
-              <p className="font-mono text-sm uppercase tracking-[0.32em] text-sky-300">
-                Nairobi, Kenya &nbsp;·&nbsp; Phenius Muthomi
-              </p>
-              <h1 className="max-w-4xl text-[clamp(2.3rem,4.4vw,4.2rem)] font-semibold leading-[0.95] tracking-[-0.06em] bg-gradient-to-br from-white via-blue-100 to-sky-400 bg-clip-text text-transparent">
-                Senior Software Engineer &amp; Systems Architect
+              <h1 className="font-mono text-sm uppercase tracking-[0.32em] text-sky-300">
+                Phenius Muthomi &nbsp;·&nbsp; Nairobi, Kenya
               </h1>
+              <h2 className="max-w-4xl text-[clamp(2.3rem,4.4vw,4.2rem)] font-semibold leading-[0.95] tracking-[-0.06em] bg-gradient-to-br from-white via-blue-100 to-sky-400 bg-clip-text text-transparent">
+                Senior Software Engineer &amp; Systems Architect
+              </h2>
               <p className="max-w-3xl text-xl leading-9 text-slate-300 md:text-2xl">
                 I design and build production systems where clients communicate through API Gateways, Application
                 Services own business logic and state, and async work moves through Worker Queues toward real-time delivery.
@@ -1962,6 +1962,21 @@ export default function Home() {
           </div>
         </motion.section>
       </div>
+
+      {/* Identity section — strengthens entity signal for search engines */}
+      <section aria-label="About Phenius Muthomi" className="border-t border-white/6 bg-[#0b0b0f]/40">
+        <div className="mx-auto max-w-7xl px-6 py-12 md:px-10">
+          <p className="font-mono text-[0.65rem] uppercase tracking-[0.28em] text-sky-400 mb-4">About</p>
+          <h2 className="text-lg font-semibold tracking-[-0.03em] text-white mb-4">About Phenius Muthomi</h2>
+          <p className="max-w-3xl text-sm leading-7 text-slate-400">
+            Phenius Muthomi is a Senior Software Engineer and Systems Architect based in Nairobi, Kenya. He specialises
+            in mobile platforms, backend services, distributed systems, fintech integrations, and real-time communication
+            infrastructure. With experience across Android, iOS, React Native, Node.js, Java, Python, and cloud-hosted
+            backend platforms, Phenius designs and builds production software ecosystems from mobile client to data store
+            — helping startups ship reliable products and engineering teams scale their architecture with confidence.
+          </p>
+        </div>
+      </section>
 
       <footer className="border-t border-white/6 bg-[#0b0b0f]/60 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl flex-col gap-8 px-6 py-10 md:px-10 md:py-12">

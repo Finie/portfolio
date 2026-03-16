@@ -12,9 +12,10 @@ const resolvedSiteUrl = normalizeSiteUrl(
 
 export const siteConfig = {
   name: "Phenius Muthomi",
-  title: "Phenius Muthomi | Senior Software Engineer and Systems Architect",
+  title: "Phenius Muthomi — Senior Software Engineer & Systems Architect",
   description:
-    "Phenius Muthomi is a senior software engineer and systems architect building mobile clients, backend platforms, fintech integrations, and real-time systems.",
+    "Portfolio of Phenius Muthomi, a Senior Software Engineer and Systems Architect in Nairobi specializing in mobile platforms, backend services, distributed systems, APIs, and real-time communication.",
+  image: "https://pheniusmuthomi.com/profile.jpg",
   longDescription:
     "Phenius Muthomi designs production software ecosystems where mobile clients and web clients communicate through an API Gateway into Application Services, with durable state in PostgreSQL, hot state in Redis, async processing through worker queues and background workers, and reliable external integrations and real-time updates.",
   url: resolvedSiteUrl,
