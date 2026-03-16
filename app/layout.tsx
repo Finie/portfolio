@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import StructuredData from "./structured-data";
 import { IBM_Plex_Mono, Space_Grotesk } from "next/font/google";
+import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -14,35 +16,42 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cipher Sage | Senior Software Engineer & Systems Architect",
-  description:
-    "Portfolio of Cipher Sage, a Senior Software Engineer and Systems Architect building connected software systems across mobile, backend, APIs, distributed communication, and real-time platforms.",
-  authors: [{ name: "Cipher Sage" }],
-  keywords: [
-    "Senior Software Engineer",
-    "Software Architect",
-    "Systems Architect",
-    "Backend Engineer",
-    "Distributed Systems Engineer",
-    "Mobile Systems Engineer",
-    "Fintech Engineer",
-    "Real-Time Systems",
-    "GraphQL",
-    "REST APIs",
-    "WebSockets",
-    "MQTT",
-  ],
+  metadataBase: new URL(siteConfig.url),
+  title: siteConfig.title,
+  description: siteConfig.description,
+  applicationName: siteConfig.name,
+  authors: [{ name: siteConfig.name }],
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
+  category: "technology",
+  referrer: "origin-when-cross-origin",
+  keywords: siteConfig.keywords,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "Cipher Sage | Senior Software Engineer & Systems Architect",
-    description:
-      "Designing and building scalable platforms, connected services, mobile applications, and real-time systems across backend, cloud, and the internet.",
+    title: siteConfig.title,
+    description: siteConfig.description,
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    locale: siteConfig.locale,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cipher Sage | Senior Software Engineer & Systems Architect",
-    description:
-      "Designing and building scalable platforms, connected services, mobile applications, and real-time systems across backend, cloud, and the internet.",
+    title: siteConfig.title,
+    description: siteConfig.description,
   },
 };
 
@@ -53,7 +62,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${spaceGrotesk.variable} ${ibmPlexMono.variable} antialiased`}>
+      <body suppressHydrationWarning className={`${spaceGrotesk.variable} ${ibmPlexMono.variable} antialiased`}>
+        <StructuredData />
         {children}
       </body>
     </html>
