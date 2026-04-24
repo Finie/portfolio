@@ -53,7 +53,7 @@ const structuredData = {
       "@id": `${siteConfig.url}/#services`,
       name: "Software engineering and systems architecture",
       description:
-        "Software engineering, systems architecture, founding engineer support, mobile and backend product development, fintech integrations, API design, and startup MVP delivery.",
+        "Software engineering, systems architecture, founding engineer support, backend, web, and mobile product development, fintech integrations, API design, and startup MVP delivery.",
       provider: { "@id": `${siteConfig.url}/#person` },
       areaServed: "Worldwide",
       audience: [
@@ -65,8 +65,9 @@ const structuredData = {
         "Founding engineer support",
         "Senior software engineering",
         "Systems architecture",
-        "Mobile app engineering",
         "Backend platform engineering",
+        "Web platform engineering",
+        "Mobile app engineering",
         "API and integration engineering",
       ],
     },

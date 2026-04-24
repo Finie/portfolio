@@ -89,7 +89,7 @@ const navigation = [
 const heroHighlights = [
   "Senior Software Engineer",
   "Systems Architect",
-  "Mobile + Backend Engineer",
+  "Backend, Web & Mobile",
 ];
 
 const heroStats = [
@@ -100,8 +100,8 @@ const heroStats = [
   },
   {
     label: "Delivery Range",
-    value: "Mobile to cloud",
-    note: "Mobile Client, Web Client, API Gateway, Application Services, and data stores",
+    value: "Web, mobile to cloud",
+    note: "clients, APIs, application services, data stores, and production infrastructure",
   },
   {
     label: "Working Style",
@@ -166,17 +166,17 @@ const timeline: TimelineEntry[] = [
   },
   {
     company: "Gladys Technologies",
-    role: "Mobile Engineer",
+    role: "Software Engineer",
     summary:
-      "Worked on a mobile application and third-party APIs for a regulated fintech platform supporting wallet-driven payment experiences in Kenya.",
+      "Developed backend systems, API gateway services, transaction databases, internal tools, and observability for a CBK-licensed payment platform supporting wallet-driven financial flows in Kenya.",
     focus: [
-      "Fintech systems",
-      "Mobile platforms",
-      "API integrations",
-      "Regulated software",
-      "Payment experiences",
+      "Backend systems",
+      "API gateway services",
+      "PostgreSQL transaction design",
+      "Event-driven processing",
+      "AWS & observability",
     ],
-    callout: "Built product and integration layers in a regulated environment where reliability, compliance, and clear API contracts all mattered.",
+    callout: "Contributed to architecture and compliance work that supported PSP licensing while building secure transaction infrastructure.",
     links: [{ label: "Website", href: "https://www.joingladys.com/" }],
     logo: { alt: "Gladys logo", src: "/logos/gladys.png", imageClassName: "h-10 w-auto" },
   },
@@ -201,17 +201,17 @@ const timeline: TimelineEntry[] = [
   },
   {
     company: "Power Financial Wellness",
-    role: "iOS Engineer",
+    role: "Senior Software Engineer",
     summary:
-      "Developed and maintained Power iOS Kenya, Power iOS Uganda, and FCB Bank Zambia iOS with emphasis on secure financial mobile experiences, maintainable architecture, and stable client networking.",
+      "Led development across Power's regional financial products, building mobile applications, backend services, relational data models, integrations, and deployment workflows for Kenya, Uganda, and Zambia.",
     focus: [
-      "Native iOS engineering",
-      "Secure financial UX",
-      "Maintainable mobile architecture",
-      "Banking product delivery",
-      "Client networking",
+      "Financial platforms",
+      "Backend services",
+      "Multi-tenant SaaS architecture",
+      "KYC and credit integrations",
+      "CI/CD & observability",
     ],
-    callout: "Built native banking and finance experiences across multiple markets and product contexts.",
+    callout: "Owned delivery across app and backend layers, from onboarding and financial flows to release automation and runtime visibility.",
     links: [
       { label: "Website", href: "https://yourpower.io/" },
       { label: "Power iOS", href: "https://apps.apple.com/ke/app/power-financial-wellness/id6471488866" },
@@ -221,17 +221,17 @@ const timeline: TimelineEntry[] = [
   },
   {
     company: "NCBA",
-    role: "Mobile Engineer / Lead",
+    role: "Senior Systems Engineer",
     summary:
-      "Led or heavily contributed to CarDuka mobile while also working on AuctionDuka, combining product engineering, architecture ownership, and close coordination with API-backed business systems and partner workflows.",
+      "Led design and development of CarDuka and AuctionsDuka across mobile and backend systems, combining React Native, Swift, Kotlin, and NestJS to deliver marketplace and fintech capabilities at production scale.",
     focus: [
-      "Mobile leadership",
-      "Product engineering",
-      "Architecture ownership",
-      "Backend collaboration",
-      "Business systems integration",
+      "Microservices architecture",
+      "REST / GraphQL / gRPC",
+      "Azure deployment & observability",
+      "PostgreSQL / Redis performance",
+      "Cross-platform product engineering",
     ],
-    callout: "Owned product-facing mobile architecture while keeping client contracts stable as backend capabilities and partner workflows evolved.",
+    callout: "Worked across product surfaces, backend services, databases, CI/CD, and observability rather than treating the delivery as mobile-only work.",
     links: [
       { label: "CarDuka Web", href: "https://carduka.com/" },
       { label: "CarDuka Android", href: "https://play.google.com/store/apps/details?id=com.carduka.ncba" },
@@ -422,15 +422,15 @@ const featuredWork: ProjectEntry[] = [
   },
   {
     name: "CarDuka",
-    description: "NCBA-backed vehicle marketplace product with customer journeys that depended on reliable backend coordination.",
-    problem: "Users needed a clean mobile experience while the product coordinated marketplace actions with banking and partner systems behind the API boundary.",
-    role: "Mobile engineer and architecture owner for client flows, API integration strategy, and maintainable app structure.",
+    description: "NCBA-backed marketplace and financing platform spanning client applications, backend services, and financial workflows.",
+    problem: "The product needed vehicle discovery, financing interactions, and transactional flows while keeping client apps, backend services, and data models coherent.",
+    role: "Senior Systems Engineer leading design and delivery across mobile clients, backend systems, APIs, database design, observability, and deployment workflows.",
     communicationChallenge:
-      "The Mobile Client depended on multiple backend capabilities, and the API surface had to stay stable while product requirements and partner workflows kept changing.",
+      "Client apps depended on evolving backend capabilities for listings, loan pre-approvals, and financial workflows, so contracts and service coordination had to stay stable as the platform scaled.",
     architectureDecision:
-      "I pushed for a consistent API Gateway boundary and clear application-level contracts so the app could evolve without coupling presentation logic to backend service changes.",
-    protocols: ["REST"],
-    stack: ["Mobile architecture", "API Gateway contracts", "Maintainable client state", "Backend collaboration", "Partner workflows"],
+      "I favored a modular NestJS backend with clear service boundaries, Prisma-backed data access, REST and GraphQL APIs for client interactions, Redis for performance, and observability through Azure-native monitoring.",
+    protocols: ["REST", "GraphQL", "gRPC"],
+    stack: ["NestJS", "Prisma ORM", "PostgreSQL", "Redis", "Azure", "Observability", "CI/CD"],
     logo: { src: "/logos/carduka_icon.png", alt: "CarDuka logo" },
     links: [
       { label: "Website", href: "https://carduka.com/" },
@@ -440,15 +440,15 @@ const featuredWork: ProjectEntry[] = [
   },
   {
     name: "AuctionDuka",
-    description: "Auction marketplace product inside NCBA's digital product suite.",
-    problem: "The platform needed auction-specific user flows, listing data, and transactional state without duplicating core backend capabilities.",
-    role: "Engineer contributing to product delivery, API integration, and system-aware feature design.",
+    description: "Auction marketplace inside NCBA's digital platform, backed by shared financial and marketplace services.",
+    problem: "Auction workflows needed fast read models, predictable transaction handling, and integration with existing marketplace and financial capabilities without duplicating core services.",
+    role: "Senior Systems Engineer contributing across backend architecture, client delivery, API composition, and distributed service contracts.",
     communicationChallenge:
-      "Auction views pulled data from multiple backend capabilities, so read models had to stay coherent while write flows remained predictable.",
+      "Auction reads and write flows cut across multiple services, so GraphQL composition, REST mutations, and inter-service communication had to stay coherent under change.",
     architectureDecision:
-      "A GraphQL Gateway (BFF) was useful for composing auction read models, while core mutations and partner-facing workflows stayed on explicit REST contracts.",
-    protocols: ["REST", "GraphQL"],
-    stack: ["Marketplace reads", "GraphQL Gateway (BFF)", "REST mutations", "Product engineering"],
+      "We combined GraphQL and REST at the client boundary with modular backend services and proto/gRPC-driven inter-service communication so auction-specific features could evolve without breaking shared platform behavior.",
+    protocols: ["REST", "GraphQL", "gRPC"],
+    stack: ["NestJS", "GraphQL", "REST APIs", "gRPC / proto", "Distributed services", "Azure"],
     logo: { src: "/logos/ncba.png", alt: "NCBA / AuctionDuka logo" },
   },
 ];
@@ -467,9 +467,9 @@ const engagementTracks: EngagementTrack[] = [
     chips: ["Founding engineer", "Startup MVP", "Technical roadmap", "Architecture direction"],
   },
   {
-    title: "Teams hiring across mobile and backend",
-    body: "I am useful in environments that need one senior engineer to reason from Mobile Client and Web Client behavior down to API Gateway contracts, Application Services, data stores, and async execution.",
-    chips: ["React Native", "Kotlin", "Swift", "TypeScript", "Node.js", "Python", "Java"],
+    title: "Teams hiring across backend, web, and mobile",
+    body: "I am useful in environments that need one senior engineer to work across backend services, web platforms, mobile clients, API contracts, data models, deployment workflows, and runtime reliability.",
+    chips: ["Next.js", "React Native", "Kotlin", "Swift", "TypeScript", "Node.js", "Python", "Java"],
   },
   {
     title: "Fintech and integration-heavy products",
@@ -480,14 +480,15 @@ const engagementTracks: EngagementTrack[] = [
 
 const serviceSearchTags = [
   "Founding engineer",
-  "Mobile + backend systems",
+  "Backend / web / mobile systems",
+  "Distributed systems",
   "API Gateway design",
   "Application Services",
   "PostgreSQL / Redis",
   "Realtime systems",
   "Fintech integrations",
-  "React Native / Kotlin / Swift",
-  "Node.js / Python / Java",
+  "Next.js / React Native / Kotlin / Swift",
+  "Node.js / Python / Java / NestJS",
 ];
 
 const skillGroupAccentColors = [
@@ -725,11 +726,25 @@ function SectionHeader({
 function SurfacePanel({
   className = "",
   children,
+  label,
 }: {
   className?: string;
   children: ReactNode;
+  label?: string;
 }) {
-  return <div className={`surface-panel ${className}`.trim()}>{children}</div>;
+  return (
+    <div className={`surface-panel ${className}`.trim()}>
+      <div className="flex items-center justify-between gap-3 mb-4">
+        <div className="flex items-center gap-[5px]">
+          <span className="window-dot bg-[#f87171]" />
+          <span className="window-dot bg-[#fbbf24]" />
+          <span className="window-dot bg-[#34d399]" />
+        </div>
+        {label && <p className="font-mono text-[0.62rem] uppercase tracking-[0.34em] text-slate-400">{label}</p>}
+      </div>
+      {children}
+    </div>
+  );
 }
 
 function MetricCard({
@@ -785,17 +800,8 @@ function HeroGraph() {
   const nodeMap = new Map(architectureNodes.map((node) => [node.label, node]));
 
   return (
-    <SurfacePanel className="p-6">
-      <div className="terminal-chrome">
-        <div className="flex items-center gap-2">
-          <span className="window-dot bg-[#f87171]" />
-          <span className="window-dot bg-[#fbbf24]" />
-          <span className="window-dot bg-[#34d399]" />
-        </div>
-        <p className="font-mono text-[0.62rem] uppercase tracking-[0.34em] text-slate-400">systems.map</p>
-      </div>
-
-      <div className="relative mt-5 overflow-hidden rounded-[26px] border border-white/10 bg-black/35 p-4">
+    <SurfacePanel className="p-6" label="systems.map">
+      <div className="relative overflow-hidden rounded-[26px] border border-white/10 bg-black/35 p-4">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(69,153,255,0.2),transparent_44%),radial-gradient(circle_at_bottom_right,rgba(92,242,211,0.16),transparent_34%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:54px_54px] opacity-25" />
 
@@ -946,17 +952,8 @@ function HeroGraph() {
 
 function RuntimePanel() {
   return (
-    <SurfacePanel className="p-5">
-      <div className="terminal-chrome">
-        <div className="flex items-center gap-2">
-          <span className="window-dot bg-[#f87171]" />
-          <span className="window-dot bg-[#fbbf24]" />
-          <span className="window-dot bg-[#34d399]" />
-        </div>
-        <p className="font-mono text-[0.62rem] uppercase tracking-[0.34em] text-slate-400">runtime.flow</p>
-      </div>
-
-      <div className="mt-5 space-y-3 font-mono text-xs leading-6 text-slate-300 sm:text-sm">
+    <SurfacePanel className="p-5" label="runtime.flow">
+      <div className="space-y-3 font-mono text-xs leading-6 text-slate-300 sm:text-sm">
         {runtimeLines.map((line, index) => (
           <motion.div
             key={line}
@@ -995,7 +992,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="relative isolate overflow-hidden">
+    <main className="relative isolate overflow-x-hidden">
       <AmbientBackground />
 
       <motion.header
@@ -1074,26 +1071,24 @@ export default function Home() {
                 Senior Software Engineer &amp; Systems Architect
               </h2>
               <p className="max-w-3xl text-xl leading-9 text-slate-300 md:text-2xl">
-                I design and build production systems where clients communicate through API Gateways, Application
-                Services own business logic and state, and async work moves through Worker Queues toward real-time delivery.
+                I design and build scalable, secure, and high-performance systems across web, mobile, and backend platforms.
               </p>
               <div className="max-w-3xl space-y-5 text-base leading-8 text-slate-400 md:text-lg">
                 <p>
-                  Hi, I&apos;m Phenius Muthomi - a Computer Science graduate and software engineer with experience building fintech
-                  systems, mobile banking apps, integration platforms, digital payment systems, and distributed backend
-                  infrastructure.
+                  Hi, I&apos;m Phenius Muthomi - a Computer Science graduate and software engineer with experience building
+                  fintech systems, marketplace platforms, integration-heavy products, and distributed backend infrastructure.
                 </p>
                 <p>
-                  I work across React Native, Kotlin, Swift, Next.js, TypeScript, Node.js, Python, Java, REST APIs,
-                  GraphQL, WebSockets, and MQTT. That makes me useful both to teams hiring a senior software engineer
-                  across the stack and to founders who need a founding engineer to move from idea to production.
+                  I work across Next.js, React Native, Kotlin, Swift, TypeScript, Node.js, Python, Java, REST APIs,
+                  GraphQL, gRPC, WebSockets, and MQTT. That makes me useful both to teams hiring a senior software
+                  engineer across backend, web, and mobile, and to founders who need a founding engineer to move from
+                  idea to production.
                 </p>
                 <p>
                   My work sits at the intersection of software engineering, systems architecture, networking, and
-                  platform design. I design systems where Mobile Clients and Web Clients enter through an API Gateway,
-                  Application Services own business logic and state in PostgreSQL and Redis, Background Workers consume
-                  jobs from a Worker Queue, and live updates reach clients through a Realtime Service or MQTT Broker
-                  when the product actually needs them.
+                  platform design. I think about whole production systems: client applications, API boundaries,
+                  application services, data stores, async workers, observability, and infrastructure behaving as one
+                  coherent platform.
                 </p>
               </div>
             </div>
@@ -1152,7 +1147,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="About"
               title="An engineer focused on connected software systems"
-              copy="I am a senior engineer with a background in Computer Science and a career spanning integration engineering, Android engineering, iOS engineering, fintech platforms, startup systems, and mobile product delivery. The throughline is connected software: Mobile Clients and Web Clients entering through API Gateway boundaries, Application Services coordinating business logic, Background Workers handling async integration work, and real-time layers keeping distributed clients in sync."
+              copy="I am a senior engineer with a background in Computer Science and a career spanning integration engineering, backend systems, web and mobile platforms, fintech products, marketplace systems, and startup delivery. The throughline is connected software: secure APIs, reliable data flows, scalable services, and production systems that hold together across clients, services, and infrastructure."
             />
           </motion.div>
 
@@ -1160,10 +1155,10 @@ export default function Home() {
             <motion.div variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASING } } }}>
               <SurfacePanel className="h-full p-7">
                 <p className="text-lg leading-8 text-slate-300">
-                  I have built systems that handle financial transactions, third-party integrations, mobile wallets,
-                  distributed services, real-time communication, and backend infrastructure. I do not think about
-                  products as isolated screens or isolated endpoints. I think about how Mobile Clients, Web Clients,
-                  Application Services, data stores, and External Integrations behave as one production system.
+                  I have built CBK-regulated payment systems, backend services, API gateways, relational data models,
+                  internal tools, multi-tenant financial platforms, mobile and web clients, and real-time systems. I
+                  do not think about products as isolated screens or isolated endpoints. I think about how clients,
+                  services, databases, background jobs, and external integrations behave as one production system.
                 </p>
               </SurfacePanel>
             </motion.div>
@@ -1233,7 +1228,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="Career Journey"
               title="A career shaped by communication-heavy systems"
-              copy="Across transport integrations, regulated fintech, mobile banking, and startup platform design, the common pattern has been software that must move reliably from client requests through application services into data stores, background processing, and external systems."
+              copy="Across transport integrations, regulated fintech, multi-country financial products, marketplace systems, and startup platform design, the common pattern has been software that must move reliably through APIs, services, data stores, background processing, and external systems."
             />
           </motion.div>
 
@@ -1242,7 +1237,10 @@ export default function Home() {
               {timeline.map((entry) => (
                 <motion.article
                   key={`${entry.company}-${entry.role}`}
-                  variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASING } } }}
+                  initial={{ opacity: 0, y: 22 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.05 }}
+                  transition={{ duration: 0.75, ease: EASING }}
                   className="relative"
                 >
                   <span className="absolute -left-[22px] top-8 h-4 w-4 rounded-full border border-sky-400/50 bg-sky-400/20 md:-left-[38px]" />
@@ -1434,17 +1432,8 @@ export default function Home() {
           {/* Layer diagram + flow explanations */}
           <div className="grid gap-6 xl:grid-cols-[1.1fr_0.9fr]">
             <motion.div variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASING } } }}>
-              <SurfacePanel className="h-full p-6">
-                <div className="terminal-chrome">
-                  <div className="flex items-center gap-2">
-                    <span className="window-dot bg-[#f87171]" />
-                    <span className="window-dot bg-[#fbbf24]" />
-                    <span className="window-dot bg-[#34d399]" />
-                  </div>
-                  <p className="font-mono text-[0.62rem] uppercase tracking-[0.34em] text-slate-400">bebea.architecture</p>
-                </div>
-
-                <div className="mt-6 space-y-1">
+              <SurfacePanel className="h-full p-6" label="bebea.architecture">
+                <div className="space-y-1">
                   {bebeaArchitectureLayers.map((layer, index) => (
                     <div key={layer.label}>
                       <motion.div
@@ -1605,7 +1594,10 @@ export default function Home() {
           }}
           className="scroll-mt-28 space-y-10"
         >
-          <motion.div variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASING } } }}>
+          <motion.div
+            data-mobile-reveal
+            variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASING } } }}
+          >
             <SectionHeader
               eyebrow="Featured Work"
               title="Projects that demonstrate product delivery and systems depth"
@@ -1617,6 +1609,7 @@ export default function Home() {
             {featuredWork.map((project) => (
               <motion.article
                 key={project.name}
+                data-mobile-reveal
                 variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.68, ease: EASING } } }}
                 whileHover={{ y: -5 }}
                 transition={{ duration: 0.25, ease: EASING }}
@@ -1769,17 +1762,8 @@ export default function Home() {
 
           <div className="grid gap-6 xl:grid-cols-[0.95fr_1.05fr]">
             <motion.div variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASING } } }}>
-              <SurfacePanel className="h-full p-7">
-                <div className="terminal-chrome">
-                  <div className="flex items-center gap-2">
-                    <span className="window-dot bg-[#f87171]" />
-                    <span className="window-dot bg-[#fbbf24]" />
-                    <span className="window-dot bg-[#34d399]" />
-                  </div>
-                  <p className="font-mono text-[0.62rem] uppercase tracking-[0.34em] text-slate-400">ai.multiplier</p>
-                </div>
-
-                <div className="mt-6 space-y-3">
+              <SurfacePanel className="h-full p-7" label="ai.multiplier">
+                <div className="space-y-3">
                   {aiPoints.map((point, index) => (
                     <motion.div
                       key={point}
@@ -1828,7 +1812,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="Who I Help"
               title="For founders, startups, and teams that need an engineer who can start from zero"
-              copy="I work with founders who need help turning an idea into a real product, with startups that need a founding engineer or senior engineer across mobile and backend, and with teams building fintech or integration-heavy platforms where API boundaries, data ownership, and runtime reliability all matter."
+              copy="I work with founders who need help turning an idea into a real product, with startups that need a founding engineer or senior engineer across backend, web, and mobile, and with teams building fintech or integration-heavy platforms where architecture, data ownership, and runtime reliability all matter."
             />
           </motion.div>
 
@@ -1858,13 +1842,13 @@ export default function Home() {
               <SurfacePanel className="h-full p-7">
                 <p className="font-mono text-[0.68rem] uppercase tracking-[0.28em] text-sky-300">Typical fit</p>
                 <h3 className="mt-4 text-2xl font-semibold tracking-[-0.04em] text-white">
-                  Senior engineering for mobile clients, backend services, and integration-heavy systems
+                  Senior engineering across backend, web, mobile, and distributed systems
                 </h3>
                 <p className="mt-5 text-base leading-8 text-slate-300">
-                  If a team needs one engineer who can reason from Mobile Client and Web Client behavior down to API
-                  Gateway contracts, Application Services, data stores, background jobs, and integration boundaries,
-                  this is the kind of work I do. The toolchain may be React Native, Kotlin, Swift, Next.js, Node.js,
-                  Python, or Java, but the value is keeping the system coherent as it grows.
+                  If a team needs one engineer who can move from product-facing clients down to backend services, API
+                  contracts, data stores, background jobs, observability, and deployment workflows, this is the kind
+                  of work I do. The toolchain may be Next.js, React Native, Kotlin, Swift, NestJS, Node.js, Python,
+                  or Java, but the value is keeping the system coherent as it grows.
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
@@ -1905,7 +1889,7 @@ export default function Home() {
                 <div className="mt-8 space-y-4">
                   {[
                     "Founding engineer or first technical hire",
-                    "Senior mobile and backend engineering",
+                    "Senior backend, web, and mobile engineering",
                     "Systems architecture and API design",
                     "Fintech, integration-heavy, and real-time platforms",
                   ].map((item) => (
@@ -1970,10 +1954,11 @@ export default function Home() {
           <h2 className="text-lg font-semibold tracking-[-0.03em] text-white mb-4">About Phenius Muthomi</h2>
           <p className="max-w-3xl text-sm leading-7 text-slate-400">
             Phenius Muthomi is a Senior Software Engineer and Systems Architect based in Nairobi, Kenya. He specialises
-            in mobile platforms, backend services, distributed systems, fintech integrations, and real-time communication
-            infrastructure. With experience across Android, iOS, React Native, Node.js, Java, Python, and cloud-hosted
-            backend platforms, Phenius designs and builds production software ecosystems from mobile client to data store
-            — helping startups ship reliable products and engineering teams scale their architecture with confidence.
+            in backend services, web and mobile platforms, distributed systems, fintech integrations, and real-time
+            communication infrastructure. With experience across Next.js, React Native, Android, iOS, Node.js, Java,
+            Python, cloud-hosted backend platforms, and production data systems, Phenius designs and builds software
+            ecosystems from client experience to service architecture and infrastructure — helping startups ship
+            reliable products and engineering teams scale with confidence.
           </p>
         </div>
       </section>
