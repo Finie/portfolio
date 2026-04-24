@@ -202,6 +202,13 @@ button {
   color: #ffffff;
 }
 
+@media (max-width: 767px) {
+  [data-mobile-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 .metric-tile {
   display: flex;
   min-height: 5.5rem;

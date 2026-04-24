@@ -14,10 +14,10 @@ export const siteConfig = {
   name: "Phenius Muthomi",
   title: "Phenius Muthomi — Senior Software Engineer & Systems Architect",
   description:
-    "Portfolio of Phenius Muthomi, a Senior Software Engineer and Systems Architect in Nairobi specializing in mobile platforms, backend services, distributed systems, APIs, and real-time communication.",
+    "Portfolio of Phenius Muthomi, a Senior Software Engineer and Systems Architect in Nairobi building scalable systems across backend, web, and mobile platforms.",
   image: "https://pheniusmuthomi.com/profile.jpg",
   longDescription:
-    "Phenius Muthomi designs production software ecosystems where mobile clients and web clients communicate through an API Gateway into Application Services, with durable state in PostgreSQL, hot state in Redis, async processing through worker queues and background workers, and reliable external integrations and real-time updates.",
+    "Phenius Muthomi designs and builds scalable, secure, and high-performance software systems across backend, web, and mobile platforms, with experience spanning fintech, marketplaces, distributed services, real-time communication, APIs, data systems, and production infrastructure.",
   url: resolvedSiteUrl,
   email: "finiephenius@gmail.com",
   phone: "+254715438186",
@@ -28,8 +28,9 @@ export const siteConfig = {
     "Phenius Muthomi",
     "Senior Software Engineer",
     "Systems Architect",
-    "Mobile Engineer",
     "Backend Engineer",
+    "Web Engineer",
+    "Software Developer",
     "Fintech Engineer",
     "Distributed Systems",
     "Real-time Systems",
@@ -40,6 +41,8 @@ export const siteConfig = {
     "System Integration",
   ],
   knowsAbout: [
+    "Backend engineering",
+    "Web engineering",
     "React Native",
     "Android",
     "Kotlin",
